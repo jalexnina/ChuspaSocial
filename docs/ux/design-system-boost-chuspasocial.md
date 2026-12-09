@@ -47,7 +47,7 @@ La publicación se representa mediante un elemento `article` con las clases `car
 4. Contenido de la publicación: `card-text`.
 5. Etiquetas: `badge badge-info`.
 6. Imágenes adjuntas: `img-fluid` y `rounded`.
-7. Acciones: botones para reaccionar, reportar y editar.
+7. Acciones: botones para reaccionar y reportar.
 8. Comentarios: plantilla reutilizable de comentarios.
 
 **Reglas:**
