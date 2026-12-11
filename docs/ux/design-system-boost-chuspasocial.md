@@ -18,16 +18,16 @@ El objetivo es mantener una interfaz coherente, accesible y adaptable, reutiliza
 
 Se deben priorizar las clases existentes de Bootstrap utilizadas por las plantillas del plugin.
 
-| Necesidad | Clases recomendadas |
-|---|---|
-| Contenedores de contenido | `container`, `row`, `col-*` |
-| Tarjetas | `card`, `card-body`, `card-title`, `card-text` |
-| Distribución | `d-flex`, `flex-wrap`, `align-items-center` |
-| Espaciado | `m-*`, `mt-*`, `mb-*`, `p-*` |
-| Texto secundario | `text-muted`, `small` |
-| Botones | `btn`, `btn-primary`, `btn-secondary`, `btn-link` |
-| Etiquetas | `badge`, `badge-info`, `badge-success`, `badge-secondary` |
-| Imágenes | `img-fluid`, `rounded`, `rounded-circle` |
+| Necesidad                 | Clases recomendadas                                       |
+| ------------------------- | --------------------------------------------------------- |
+| Contenedores de contenido | `container`, `row`, `col-*`                               |
+| Tarjetas                  | `card`, `card-body`, `card-title`, `card-text`            |
+| Distribución              | `d-flex`, `flex-wrap`, `align-items-center`               |
+| Espaciado                 | `m-*`, `mt-*`, `mb-*`, `p-*`                              |
+| Texto secundario          | `text-muted`, `small`                                     |
+| Botones                   | `btn`, `btn-primary`, `btn-secondary`, `btn-link`         |
+| Etiquetas                 | `badge`, `badge-info`, `badge-success`, `badge-secondary` |
+| Imágenes                  | `img-fluid`, `rounded`, `rounded-circle`                  |
 
 Las clases deben utilizarse de acuerdo con su propósito semántico. No se deben crear variantes visuales innecesarias cuando Boost ya proporciona una solución equivalente.
 
@@ -89,11 +89,11 @@ La ficha de un libro utiliza el componente `card`.
 
 **Estados:**
 
-| Estado | Clase |
-|---|---|
-| Disponible | `badge badge-success` |
-| Vendido | `badge badge-secondary` |
-| Asignatura | `badge badge-info` |
+| Estado     | Clase                   |
+| ---------- | ----------------------- |
+| Disponible | `badge badge-success`   |
+| Vendido    | `badge badge-secondary` |
+| Asignatura | `badge badge-info`      |
 
 El estado debe comunicarse mediante texto y no únicamente mediante color. La ficha debe conservar una estructura clara incluso cuando no tenga fotografía.
 
@@ -130,11 +130,11 @@ El estado vacío no debe confundirse con un error de carga.
 
 Los componentes deben adaptarse al ancho disponible sin provocar desplazamiento horizontal.
 
-| Dispositivo | Comportamiento esperado |
-|---|---|
-| Móvil | Contenido en una columna, imágenes adaptables y acciones accesibles. |
-| Tableta | Distribución flexible según el espacio disponible. |
-| Escritorio | Aprovechar el espacio disponible manteniendo una lectura ordenada. |
+| Dispositivo | Comportamiento esperado                                              |
+| ----------- | -------------------------------------------------------------------- |
+| Móvil       | Contenido en una columna, imágenes adaptables y acciones accesibles. |
+| Tableta     | Distribución flexible según el espacio disponible.                  |
+| Escritorio  | Aprovechar el espacio disponible manteniendo una lectura ordenada.   |
 
 Reglas generales:
 
@@ -182,15 +182,15 @@ También existe un indicador de foco mediante `:focus-visible` para elementos co
 
 Los componentes deben cumplir las recomendaciones de accesibilidad WCAG 2.1 nivel AA.
 
-| Elemento | Criterio |
-|---|---|
-| Texto normal | Contraste mínimo de 4.5:1 |
-| Texto grande | Contraste mínimo de 3:1 |
+| Elemento                         | Criterio                                              |
+| -------------------------------- | ----------------------------------------------------- |
+| Texto normal                     | Contraste mínimo de 4.5:1                             |
+| Texto grande                     | Contraste mínimo de 3:1                               |
 | Controles e indicadores visuales | Contraste mínimo de 3:1 respecto a colores adyacentes |
-| Navegación por teclado | Todos los controles interactivos deben ser accesibles |
-| Foco | Debe existir un indicador visible |
-| Imágenes informativas | Deben contar con texto alternativo adecuado |
-| Estados | No deben comunicarse únicamente mediante color |
+| Navegación por teclado           | Todos los controles interactivos deben ser accesibles |
+| Foco                             | Debe existir un indicador visible                     |
+| Imágenes informativas            | Deben contar con texto alternativo adecuado           |
+| Estados                          | No deben comunicarse únicamente mediante color        |
 
 Además:
 
